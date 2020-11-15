@@ -62,4 +62,6 @@ To set the User Settings for that purpose, open first the User Settings window (
 
 (show image)
 
+Once the **Auto-load with suggestions?** box is ticked, the action in the menu bar _File > Open..._ will automatically open the file dialog explorer and load the file without using the dedicated iSCAN window. You can still alternatively use the keyboard shortcut _Ctrl + O_ (on MacOS: _Cmd + O_) to perform the same action.
+
 If the **Auto-load with suggestions?** box is not ticked, the rest of the settings in these two tabs will nonetheless be used to initialise the suggestions in the explorer window.
