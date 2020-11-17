@@ -53,3 +53,7 @@ This will open the _Background Correction_ window used to select the different s
 In this tutorial, we will go with the suggested correction, by using **Division** and **Median** respectively for the computation type and the background generation type. We keep the **Correct intensity fluctuations** box ticked as well as the **Replace current tab?** one.
 
 Of course, feel free to adapt this to the needs of your own stack being corrected. **Please be aware that only image stacks can be background corrected. Trying to correct a single image will raise an error automatically.**
+
+# 3 - Particle detection
+
+# 4 - Intensity measurement
