@@ -51,3 +51,23 @@ In addition to the selection of the background correction to compute, other sett
 - **Crop the image?**, **Crop size (px)** and **Correct signed bits?** These settings are automatically pre-filled with recommandations made by iSCAN to improve the speed and efficiency of the image processing. The user is free to select or de-select any of them. More informations can be found in the page [Open an image](https://github.com/vivien-walter/iscan/wiki/Open-an-image#recommendations-to-open-the-image).
 
 - **Replace current tab?** If this box is selected, the corrected image will replace the original image in its tab. If unselected, a new tab with the corrected image will be opened.
+
+# Loading with default recommendation
+
+## Editing the settings
+
+Once you are satisfied with your settings for the background correction of your stack, and once you are certain that you are likely to re-use these settings all the time, you can edit the User Settings to save your favorite settings and always load them when the window is opened. To set the User Settings for that purpose, open first the User Settings window (in the menu bar, select _Help > User Settings_) and select the **Image** tab.
+
+[[https://github.com/vivien-walter/iscan/blob/master/docs/help/open_image/settings_image.png|User settings tab to modify images]]
+
+Select here whether to use a **Median** or **Mean** computation for the generation of the background image, and whether you want to compute the **Division** or **Subtraction** of the stack by the background image.
+
+You can decide to automatically perform the background correction straight after an image is loaded in iSCAN. This can be done by going in the **I/O** tab and ticking the **Correct background automatically?** box.
+
+[[https://github.com/vivien-walter/iscan/blob/master/docs/help/open_image/settings_io.png|User settings tab for opening images]]
+
+## Background correction on auto-load
+
+If **Auto-load with suggestions?** is also ticked, using the _File > Open..._ selection in the bar menu will both automatically load the selected image stacks and apply the background correction without requiring further user input.
+
+The background correction will also be automatically applied if you are using the _File > Open Recent_ selection.
