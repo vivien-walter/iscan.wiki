@@ -4,11 +4,11 @@
 
 To open an image in iSCAN, simply use the menu bar of the software and select _File > Open..._ You can alternatively use the keyboard shortcut _Ctrl + O_ (on MacOS: _Cmd + O_)
 
-(Image of the menu)
+[[https://github.com/vivien-walter/iscan/blob/master/docs/help/open_image/menubar.png|Open image(s) from the menu]]
 
 This will open the _Open Image or Stack..._ window used to explore the images on the disk and pre-analyse them, as illustrated below.
 
-(Image of the window)
+[[https://github.com/vivien-walter/iscan/blob/master/docs/help/open_image/main_window.png|Window to select and load image(s) in iSCAN]]
 
 ## Selection of the input and loading the image
 
@@ -26,7 +26,7 @@ Once the **Browse** button has been used to select an image, the window will dis
 - The image size (in px by px units)
 - The bitness of the image (either 8 or 16 bits).
 
-(Image of example)
+[[https://github.com/vivien-walter/iscan/blob/master/docs/help/open_image/image_details.png|Information on the image]]
 
 _Note: The bitness is only estimated by iSCAN. If the bitness is not correct, be careful with the _Correct signed bits?_ suggestion._
 
@@ -34,9 +34,9 @@ _Note: The bitness is only estimated by iSCAN. If the bitness is not correct, be
 
 When an image stack is being opened, it can be desirable to only open a reduced selection of frames, especially if the stack is too long (> 1000 frames). This can be done using the **Open range** slider provided. Move the two limits of the range to the desired first and last frames that you want to open.
 
-(Image of typical selection)
+[[https://github.com/vivien-walter/iscan/blob/master/docs/help/open_image/range_selection.png|Selecting the range of frames to be opened]]
 
-_In the example above, Bla_
+_In the example above, 300 frames have been found in the image stack, but the range selection has been modified to only open the frames 50 to 200._
 
 ## Recommendations to open the image
 
@@ -56,11 +56,11 @@ To set the User Settings for that purpose, open first the User Settings window (
 
 - **Input/Output (I/O)** tab: first, you need to specify whether you are going to open **Single file** or **Images folder** using their respective radio button. Only one option can be selected at once. Check the **Auto-load with suggestions?** box to bypass the explorer window and automatically load the selection. You can also tick the **Correct background automatically?** box to directly apply the background correction when the image(s) are opened.
 
-(show image)
+[[https://github.com/vivien-walter/iscan/blob/master/docs/help/open_image/settings_io.png|User settings tab for opening images]]
 
 - **Image** tab: select here if you want the images to be automatically cropped to a given size by ticking the box **Crop the image** and by typing the **Crop size (px)**. Tick the box **Correct signed bits** to let iSCAN decide whether it should correct signed bits images automatically or not.
 
-(show image)
+[[https://github.com/vivien-walter/iscan/blob/master/docs/help/open_image/settings_image.png|User settings tab to modify images]]
 
 Once the **Auto-load with suggestions?** box is ticked, the action in the menu bar _File > Open..._ will automatically open the file dialog explorer and load the file without using the dedicated iSCAN window. You can still alternatively use the keyboard shortcut _Ctrl + O_ (on MacOS: _Cmd + O_) to perform the same action.
 
