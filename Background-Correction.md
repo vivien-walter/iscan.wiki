@@ -14,7 +14,7 @@ This will open the _Background Correction_ window used to select the different s
 
 ## Selection of the type of correction
 
-iSCAN allows you to chose between multiple types of background corrections for your stack of image.
+iSCAN allows you to chose between multiple types of background corrections for your stack of image. When you are satisfied with your selection, please click on the **Apply** button. You can cancel anytime with the **Cancel** button.
 
 ### Background generation
 
@@ -44,4 +44,10 @@ Choosing between mean/median and division/subtraction can be seen as a tough cho
 
 ## Other correction and general settings
 
-In addition to the selection 
+In addition to the selection of the background correction to compute, other settings can be selected in the window. These settings are described below:
+
+- **Correct intensity fluctuations?** Ticking this box will automatically correct any overall intensity fluctuations over time. For more information, please check the dedicated page.
+
+- **Crop the image?**, **Crop size (px)** and **Correct signed bits?** These settings are automatically pre-filled with recommandations made by iSCAN to improve the speed and efficiency of the image processing. The user is free to select or de-select any of them. More informations can be found in the page [Open an image](https://github.com/vivien-walter/iscan/wiki/Open-an-image#recommendations-to-open-the-image).
+
+- **Replace current tab?** If this box is selected, the corrected image will replace the original image in its tab. If unselected, a new tab with the corrected image will be opened.
