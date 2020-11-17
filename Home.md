@@ -35,7 +35,7 @@ To install iSCAN on a Unix machine, you will need to compile the software yourse
 
 ### Getting started
 
-You can get started with iSCAN by following any of the tutorials listed below:
+You can get started with iSCAN by following any of the tutorials listed below. We recommend first time users to go through the [Quick and Dirty Tutorial](https://github.com/vivien-walter/iscan/wiki/Quick-and-Dirty-Tutorial) before checking any of the other tutorials or the documentation.
 
 - (To be added)
 
