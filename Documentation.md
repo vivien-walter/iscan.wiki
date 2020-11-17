@@ -7,3 +7,5 @@ Please visit the tutorials page for example on how to use these functions.
 * [Open an image](https://github.com/vivien-walter/iscan/wiki/Open-an-image)
 
 # Images and stacks corrections
+
+* [Background Correction](https://github.com/vivien-walter/iscan/wiki/Background-Correction)
