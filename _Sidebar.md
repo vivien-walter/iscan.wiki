@@ -1,4 +1,4 @@
-## [Home](https://github.com/vivien-walter/iscan/wiki)
+# [Home](https://github.com/vivien-walter/iscan/wiki)
 
 ## Getting Started
 
