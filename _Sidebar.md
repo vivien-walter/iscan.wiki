@@ -1,11 +1,11 @@
-# [Home](https://github.com/vivien-walter/iscan/wiki)
+## [Home](https://github.com/vivien-walter/iscan/wiki)
 
-# Getting Started
+## Getting Started
 
-# [Documentation](https://github.com/vivien-walter/iscan/wiki/Documentation)
+## [Documentation](https://github.com/vivien-walter/iscan/wiki/Documentation)
 
-## Opening and handling images
+### Opening and handling images
 
 - [Open an image](https://github.com/vivien-walter/iscan/wiki/Open-an-image)
 
-## Images and stacks corrections
+### Images and stacks corrections
