@@ -2,6 +2,8 @@
 
 ## Getting Started
 
+- [Quick and Dirty Tutorial](https://github.com/vivien-walter/iscan/wiki/Quick-and-Dirty-Tutorial)
+
 ## [Documentation](https://github.com/vivien-walter/iscan/wiki/Documentation)
 
 ### Opening and handling images
