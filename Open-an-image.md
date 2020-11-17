@@ -50,6 +50,8 @@ _Note: Depending on the quality of the image, iSCAN can be mistaking an unsigned
 
 # Loading with default recommendation
 
+## Selection of the default settings
+
 To speed up the image opening process, it is possible to set the **User Settings** to automatically open and load images without using the explorer window described above.
 
 To set the User Settings for that purpose, open first the User Settings window (in the menu bar, select _Help > User Settings_). Set them the options in the following tabs to set how images can be automatically opened:
@@ -65,3 +67,9 @@ To set the User Settings for that purpose, open first the User Settings window (
 Once the **Auto-load with suggestions?** box is ticked, the action in the menu bar _File > Open..._ will automatically open the file dialog explorer and load the file without using the dedicated iSCAN window. You can still alternatively use the keyboard shortcut _Ctrl + O_ (on MacOS: _Cmd + O_) to perform the same action.
 
 If the **Auto-load with suggestions?** box is not ticked, the rest of the settings in these two tabs will nonetheless be used to initialise the suggestions in the explorer window.
+
+## Opening recent file(s)
+
+iSCAN records the path to each image or image stack being loaded in the software. The list can be accessed from the menu bar in _File > Open Recent_, and clicking on any of the displayed path will automatically open the image.
+
+Since Open Recent bypasses the _Open Image or Stack..._ window, the image will be loaded with the default user settings (_e.g._ crop, background correction). 
