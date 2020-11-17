@@ -4,7 +4,7 @@
 
 ## Access the correction window
 
-To open an image in iSCAN, simply use the menu bar of the software and select _Process Image > Adjust... > Background correction_.
+To perform a background correction, simply use the menu bar of the software and select _Process Image > Adjust... > Background correction_.
 
 [[https://github.com/vivien-walter/iscan/blob/master/docs/help/background_correction/menubar.png|Accessing the background correction window from the menu bar]]
 
