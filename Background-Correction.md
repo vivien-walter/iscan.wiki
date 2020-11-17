@@ -6,11 +6,11 @@
 
 To open an image in iSCAN, simply use the menu bar of the software and select _Process Image > Adjust... > Background correction_.
 
-(Image menu)
+[[https://github.com/vivien-walter/iscan/blob/master/docs/help/background_correction/menubar.png|Accessing the background correction window from the menu bar]]
 
 This will open the _Background Correction_ window used to select the different settings of the background correction to apply on the stack, as illustrated below.
 
-(Image window)
+[[https://github.com/vivien-walter/iscan/blob/master/docs/help/background_correction/main_window.png|Main window of the background correction]]
 
 ## Selection of the type of correction
 
@@ -40,7 +40,7 @@ Choosing between mean/median and division/subtraction can be seen as a tough cho
 
 - **Mean or Median value?** These computations of the background image sound similar, but they can bring huge differences. To illustrate these differences, imagine that your background has an intensity value of N. If in your stack a particle briefly (e.g. 10% of the frames) crosses a pixel, the intensity will be changed from N to N'. When calculating the background image, a mean image will be the sum of all the frames at N + all frames at N' (in the example above, 0.9 N + 0.1 N') divided by the total number of frames. So the resulting background won't be exactly equals to N. Since spurious points are either darker (N' < N) or brighter (N' > N) than the background, the median will discard them as long as they are not present for more than 50% of the frames. This is illustrated below
 
-(Illustration)
+[[https://github.com/vivien-walter/iscan/blob/master/docs/help/background_correction/mean_vs_median.png|Difference between mean and median values]]
 
 ## Other correction and general settings
 
